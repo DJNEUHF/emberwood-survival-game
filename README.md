@@ -1,3 +1,9 @@
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/DJNEUHF/emberwood-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/DJNEUHF/emberwood-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+参赛任务：[Make the best survival game](https://make.fun/bounty/best-survival-game-20261130-2200)
+
 # 烬木林 Emberwood
 
 一场大火烧过这片林子，余烬里又长出了新芽。你是最后的守林人：白天采集、建造，夜里在烬狼的围攻下活到黎明。5 分钟一局的原创 2D 浏览器生存游戏。
